@@ -1,0 +1,11 @@
+id = "mushoku_tensei_rust"
+name = "Mushoku Tensei: Path of Mage (Rust)"
+version = "0.1.0"
+api = "0.2"
+side = "both"
+authors = ["User"]
+description = "Mushoku Tensei RPG core for Horizon (Rust Edition): 215 spells, 150 sword techniques, 140 Guild contracts (F-S), 27 locations, 5 spirits, and anime combat."
+
+# For portable Android/PC builds, keep [wasm] table (remove if switching to [native]).
+[wasm]
+entry = "target/wasm32-wasip2/release/mushoku_tensei_rust.wasm"

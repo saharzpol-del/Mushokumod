@@ -1,0 +1,137 @@
+{
+  "presets": [
+    {
+      "id": "android_low",
+      "label": "Android / Эконом",
+      "maxParticlesPerEvent": 14,
+      "circleSegments": 16,
+      "slashSegments": 8,
+      "maxAfterimages": 1,
+      "glowStrength": 0.55,
+      "dynamicLightRadius": 4.0,
+      "screenFlashStrength": 0.35,
+      "screenShakeStrength": 0.45,
+      "chromaticAberration": false,
+      "emissiveTextures": true,
+      "vignetteEnabled": true,
+      "runeRotationSpeed": 0.9,
+      "hitstopScale": 0.5
+    },
+    {
+      "id": "balanced",
+      "label": "Сбалансированный",
+      "maxParticlesPerEvent": 32,
+      "circleSegments": 32,
+      "slashSegments": 16,
+      "maxAfterimages": 3,
+      "glowStrength": 0.90,
+      "dynamicLightRadius": 8.0,
+      "screenFlashStrength": 0.65,
+      "screenShakeStrength": 0.80,
+      "chromaticAberration": true,
+      "emissiveTextures": true,
+      "vignetteEnabled": true,
+      "runeRotationSpeed": 1.25,
+      "hitstopScale": 1.0
+    },
+    {
+      "id": "anime_ultra",
+      "label": "Аниме Ультра (ПК)",
+      "maxParticlesPerEvent": 64,
+      "circleSegments": 64,
+      "slashSegments": 28,
+      "maxAfterimages": 5,
+      "glowStrength": 1.35,
+      "dynamicLightRadius": 14.0,
+      "screenFlashStrength": 0.95,
+      "screenShakeStrength": 1.15,
+      "chromaticAberration": true,
+      "emissiveTextures": true,
+      "vignetteEnabled": true,
+      "runeRotationSpeed": 1.65,
+      "hitstopScale": 1.25
+    }
+  ],
+  "schoolPalettes": [
+    {
+      "school": "fire",
+      "primary": "#FF5E1A",
+      "secondary": "#FFD15C",
+      "core": "#FFF5D6",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_fire",
+      "particleKind": "flame_ember"
+    },
+    {
+      "school": "water",
+      "primary": "#1BA4FF",
+      "secondary": "#7BE3FF",
+      "core": "#ECFBFF",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_water",
+      "particleKind": "water_helix"
+    },
+    {
+      "school": "earth",
+      "primary": "#C98B3B",
+      "secondary": "#F0CA82",
+      "core": "#FFF3D9",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_earth",
+      "particleKind": "stone_shard"
+    },
+    {
+      "school": "wind",
+      "primary": "#4CEB9F",
+      "secondary": "#B9FFD9",
+      "core": "#F2FFF8",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_wind",
+      "particleKind": "wind_ribbon"
+    },
+    {
+      "school": "thunder",
+      "primary": "#6F68FF",
+      "secondary": "#A8DCFF",
+      "core": "#FFFFFF",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_thunder",
+      "particleKind": "lightning_arc"
+    },
+    {
+      "school": "heal",
+      "primary": "#46E388",
+      "secondary": "#FFE97D",
+      "core": "#FFFDF0",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_heal",
+      "particleKind": "emerald_helix"
+    },
+    {
+      "school": "barrier",
+      "primary": "#5CD6FF",
+      "secondary": "#FFD972",
+      "core": "#FFFFFF",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_barrier",
+      "particleKind": "hex_rune"
+    },
+    {
+      "school": "summon",
+      "primary": "#FFC847",
+      "secondary": "#C688FF",
+      "core": "#FFFDF2",
+      "circleTexture": "mushoku_tensei_rust:vfx/circle_summon",
+      "particleKind": "astral_glyph"
+    }
+  ],
+  "hud": {
+    "manaBarColor": "#28B7FF",
+    "manaBarGlow": "#A8ECFF",
+    "staminaBarColor": "#FFBA3B",
+    "staminaBarGlow": "#FFF0B3",
+    "staffChargeColor": "#63E6FF",
+    "staffOvercastColor": "#FFE169",
+    "toukiAuraColor": "#FFF099",
+    "parryReadyColor": "#7CE7FF",
+    "counterReadyColor": "#FF4D4D",
+    "comboColors": ["#FFFFFF", "#9CE4FF", "#FFCE4A", "#FF4A6E"],
+    "showMagicCircleOverlay": true,
+    "showDemonEyeVignette": true,
+    "showStaffChargeArc": true,
+    "showComboCounter": true
+  }
+}

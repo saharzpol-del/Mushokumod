@@ -1,0 +1,60 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "mushoku_tensei_rust:item/wooden_training_staff",
+    "layer1": "mushoku_tensei_rust:item/wooden_training_staff_e"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        48
+      ],
+      "translation": [
+        0,
+        7.2,
+        1.2
+      ],
+      "scale": [
+        1.35,
+        1.35,
+        0.9
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -48
+      ],
+      "translation": [
+        0,
+        7.2,
+        1.2
+      ],
+      "scale": [
+        1.35,
+        1.35,
+        0.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        28
+      ],
+      "translation": [
+        1.4,
+        3.8,
+        1.1
+      ],
+      "scale": [
+        1.05,
+        1.05,
+        0.85
+      ]
+    }
+  }
+}

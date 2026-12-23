@@ -1,0 +1,35 @@
+name: CI & Package
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+
+      - name: Check & test
+        run: |
+          cargo clippy --all-targets -- -D warnings
+          cargo test
+
+      - name: Package mod bundle
+        run: |
+          mkdir -p dist/mushoku_horizon_rust
+          cp -r Cargo.toml horizon-mod.toml README_RU.md src data assets dist/mushoku_horizon_rust/
+          (cd dist && zip -r ../mushoku_tensei_horizon_rust_build.zip mushoku_horizon_rust)
+
+      - name: Upload packaged mod artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mushoku_tensei_horizon_rust
+          path: mushoku_tensei_horizon_rust_build.zip
